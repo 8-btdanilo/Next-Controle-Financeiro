@@ -1,0 +1,60 @@
+/* ----- CONFIGURAÇÕES GERAIS DO SITE ----- */
+body {
+    font-family: Arial;      /* Define a fonte padrão para o texto */
+    margin: 20px;            /* Espaçamento externo da página */
+    background:#1c1c1e;      /* Cor de fundo (cinza escuro estilo Apple) */
+    color:#f5f5f7;           /* Cor padrão do texto (cinza claro) */
+}
+
+/* ----- ESTILO DOS CAMPOS E BOTÕES ----- */
+input, select, button {
+    margin: 5px 0;           /* Espaçamento vertical entre os elementos */
+    padding: 10px;           /* Espaçamento interno */
+    border-radius:8px;       /* Bordas arredondadas */
+    border:1px solid #3a3a3c;/* Borda cinza escuro */
+}
+
+/* ----- ESTILO DOS CAMPOS DE TEXTO E SELECT ----- */
+input, select {
+    background:#2c2c2e;      /* Cor de fundo dos campos */
+    color:#f5f5f7;           /* Cor do texto dentro dos campos */
+}
+
+/* ----- ESTILO DO BOTÃO ----- */
+button {
+    background:#3a3a3c;      /* Cor padrão do botão */
+    color:#f5f5f7;           /* Cor do texto do botão */
+}
+
+/* ----- EFEITO QUANDO O MOUSE PASSA POR CIMA DO BOTÃO ----- */
+button:hover {
+    background:#505052;      /* Muda para um cinza levemente mais claro */
+}
+
+/* ----- ESTILO DA TABELA ----- */
+table {
+    width: 100%;             /* Tabela ocupa toda a largura da tela */
+    border-collapse: collapse;/* Junta as bordas das células */
+    margin-top: 20px;        /* Espaço acima da tabela */
+}
+
+/* ----- CÉLULAS DA TABELA (tanto th quanto td) ----- */
+th, td {
+    border: 1px solid #3a3a3c; /* Bordas das células */
+    padding: 12px;             /* Espaço interno das células */
+}
+
+/* ----- CABEÇALHO DA TABELA (th) ----- */
+th { 
+    background: #2c2c2e;     /* Cor do fundo do cabeçalho */
+    color:#f5f5f7;           /* Cor do texto do cabeçalho */
+}
+
+/* ----- CAIXA DO SALDO ----- */
+#saldoBox { 
+    position:absolute;       /* Permite posicionar livremente na tela */
+    top:40px;                /* Distância do topo */
+    right:40px;              /* Distância da direita */
+    font-size:60px;          /* Tamanho da fonte */
+    font-weight:bold;        /* Deixa o valor do saldo mais forte */
+}
